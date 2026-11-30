@@ -28,6 +28,7 @@ cask "kdeconnect" do
   depends_on macos: :ventura
 
   app "KDE Connect.app"
+  binary "#{appdir}/KDE Connect.app/Contents/MacOS/kdeconnect-cli"
 
   zap trash: [
     "~/Library/Application Support/kdeconnect",
