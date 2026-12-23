@@ -1,8 +1,8 @@
 cask "kdeconnect" do
   arch arm: "arm64", intel: "x86_64"
 
-  version_arm = "7113"
-  sha256_arm = "811a5fc5eda8e2cc42acf6d59f1816f5ba0312dce94839d0435c2a1dbde59b22"
+  version_arm = "7120"
+  sha256_arm = "5bd1290a04c16761f8fb5b7300021b1498581b7acb4c781fe758d80b7c9322cf"
   version_intel = "6589"
   sha256_intel = "7a9319a9e1426321b7cc4fe155467a34e698a9766f62fb8c5d1a1387e55bdb19"
 
